@@ -1,0 +1,222 @@
+.navdefault {
+    background: white;
+}
+
+[class$=der] {
+    color: rgba(17, 16, 16, 0.74);
+    font-family:'Times New Roman', Times, serif;
+    font-size: 26px;
+    font-style: italic;
+}
+
+.header2~span {
+    color: green;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 26px;
+    font-style: italic;
+}
+
+.navbrand2 {
+    color: green;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 26px;
+    font-style: italic;
+}
+
+.navmenu {
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    margin-top: 25px;
+}
+
+.container1heading {
+    font-size: 35px;
+    font-style: italic;
+    margin-bottom: 40px;
+    text-decoration: underline;
+    text-decoration-color: rgb(230, 182, 79);
+    text-decoration-thickness: 5px;
+    font-weight: 500;
+    font-family: 'Times New Roman', Times, serif
+}
+
+.container1body1 {
+    font-size: 24px;
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+    color: black;
+    font-weight: normal;
+    margin-bottom: 50px;
+}
+
+.container1para2 {
+    font-size: 20px;
+    font-style: italic;
+    margin-bottom: 50px;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+.container1button {
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    margin-bottom: 50px;
+}
+
+.container1para3 {
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-size: 18px;
+}
+
+.container2subheading,.container3subheading,.container5subheading,.container6subheading,.container7subheading {
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-size: 30px;
+    margin-top: 100px;
+    text-align: center;
+}
+
+.container2heading,.container5name,.container6para,.container7heading {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+    font-style: italic;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.hyper,.hyper4,.hyper5 {
+    width: 250px;
+    border-top: 2px solid #cdb632;
+}
+
+.container2para1,.container2para3 {
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+    /* margin-right: 220px;
+    margin-left: 220; */
+    margin-top: 30px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.container2para2 {
+    font-style: italic;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 15px;
+    text-align: center;
+}
+
+.container4bgcolor {
+    background: rgb(218, 184, 190);
+}
+
+.container4heading {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    font-style: italic;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+.container4image {
+    display: block;
+    margin: auto;
+    height: 300px;
+    width: 220px;
+}
+
+.container4para1 {
+    font-size: 17px;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.hyper2,.hyper3,.hyper4 {
+    width: 200px;
+    border-top: 2px solid #cdb632;
+}
+
+.container5para {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+    font-style: italic;
+    margin-top: 60px;
+    text-align: center;
+}
+
+.container5para1 {
+    text-align: center;
+    font-size: 15px;
+}
+
+.container5image {
+    display: block;
+    margin: auto;
+    height: 300px;
+    width: 230px;
+}
+
+.container5about {
+    font-size: 13px;
+    color: rgba(5, 31, 5, 0.582);
+    text-align: center;
+    font-style: italic;
+    margin-top: 8px;
+}
+
+.container6panelbody {
+    font-size: 15px;
+    background: blue;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    height: 300px;
+}
+
+.container6feedback {
+    margin-top: 45px;
+}
+
+.container7margin {
+    margin-bottom: 150px;
+    margin-top: 75px;
+}
+
+.container7panelbody {
+    background:  rgb(218, 200, 203);
+    text-align: center;
+    height: 280px;
+}
+
+.container7image {
+    display: block;
+    margin: auto;
+}
+
+.container7para {
+    font-style: italic;
+    font-size: 14px;
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: 50px;
+}
+
+.container8content {
+    font-size: 15px;
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.container8footer {
+    background: darkblue;
+    color: white;
+}
